@@ -1,6 +1,5 @@
-def minuscula(texto):
-    return texto.lower()
+# Lendo de um arquivo
 
-texto = "PYTHON"
-texto_convertido = minuscula(texto)
-print(texto_convertido)
+with open('ex040.py', 'r') as arquivo:
+    conteudo = arquivo.read()
+    print(conteudo)
