@@ -1,5 +1,4 @@
-```markdown
-# 🐍 Repositório de Estudos de Lógica de Programação com Python
+# 🐍 Estudos de Lógica de Programação com Python
 
 Este repositório serve como uma coleção prática de exercícios e exemplos de código Python, focados no desenvolvimento e aprimoramento da lógica de programação.
 
@@ -8,24 +7,24 @@ Este repositório serve como uma coleção prática de exercícios e exemplos de
 
 ## 🧐 Sobre o Projeto
 
-O `estudos-logica-com-python` é um repositório didático projetado para auxiliar no aprendizado e na prática de conceitos fundamentais de lógica de programação utilizando a linguagem Python. Ele aborda a decomposição de problemas em passos menores e a organização sistemática desses passos para a criação de soluções algorítmicas.
+O projeto `estudos-logica-com-python` é uma coleção didática de exercícios e exemplos de código Python, concebida para fortalecer a compreensão e aplicação de conceitos fundamentais de lógica de programação. Ele foca na metodologia de decomposição de problemas complexos em etapas gerenciáveis e na construção sistemática de algoritmos eficientes.
 
-A estrutura do projeto visa fornecer um ambiente hands-on, onde cada script no diretório `code-atividades/` representa um exercício ou um exemplo prático de um conceito específico. O objetivo é permitir que o estudante execute, modifique e compreenda o funcionamento de algoritmos básicos e intermediários.
+A arquitetura do repositório é organizada para oferecer um ambiente prático, onde cada script Python dentro do diretório `code-atividades/` ilustra um exercício ou um conceito específico. Isso permite que o usuário execute, analise e adapte implementações de algoritmos básicos e intermediários, promovendo um aprendizado ativo.
 
-Um exemplo notável de modularização e organização é o script `main.py`, que interage com o módulo `calcArea.py` para demonstrar o cálculo de áreas de diferentes figuras geométricas. Essa abordagem ilustra a importância de separar responsabilidades e reutilizar código.
+Um exemplo prático de modularização e separação de responsabilidades é demonstrado pela interação entre `main.py` e `calcArea.py`. O `main.py` atua como um ponto de entrada interativo, utilizando as funções de cálculo de área definidas no módulo `calcArea.py`, reforçando princípios de reuso de código e organização. Além disso, o `main.py` incorpora tratamento básico de erros (`try-except`) para gerenciar entradas inválidas do usuário, um conceito crucial para a robustez de aplicações.
 
-Além dos exemplos práticos, o projeto é complementado por uma Wiki detalhada, que oferece o embasamento teórico para os conceitos abordados, incluindo:
+Complementarmente aos exemplos práticos, o projeto é suportado por uma Wiki que oferece o embasamento teórico para os conceitos explorados, abrangendo tópicos como:
 *   [Introdução a Lógica de Programação](https://github.com/alinealien/estudos-logica-com-python/wiki/1.-L%C3%B3gica-de-Programa%C3%A7%C3%A3o)
 *   [Estrutura de Dados](https://github.com/alinealien/estudos-logica-com-python/wiki/2.-Estrutura-de-Dados)
 *   [Programação Orientada a Objetos](https://github.com/alinealien/estudos-logica-com-python/wiki/3.-Programa%C3%A7%C3%A3o-Orientada-a-Objetos)
 
 ## ✨ Funcionalidades
 
-*   **Coleção de Exercícios Práticos:** Diversos scripts Python (`ex001.py` a `ex048.py` e outros) que cobrem uma ampla gama de problemas de lógica de programação.
-*   **Exemplos de Estruturas de Controle:** Implementações práticas de condicionais (`if/elif/else`), laços de repetição (`for`, `while`).
-*   **Manipulação de Dados:** Exemplos de entrada e saída de dados, manipulação de strings, números e tipos básicos.
-*   **Modularização de Código:** Demonstração de como organizar funções em módulos separados, como visto na interação entre `main.py` e `calcArea.py` para o cálculo de áreas geométricas.
-*   **Tratamento Básico de Erros:** Implementação de blocos `try-except` para lidar com entradas inválidas do usuário.
+*   **Coleção de Exercícios Práticos:** Uma vasta gama de scripts Python (`ex001.py` a `ex048.py` e outros) que abordam diversos problemas de lógica de programação, desde operações básicas até estruturas de dados simples.
+*   **Implementação de Estruturas de Controle:** Exemplos claros de uso de condicionais (`if/elif/else`) e laços de repetição (`for`, `while`) para controle de fluxo.
+*   **Manipulação de Dados Fundamentais:** Demonstrações de entrada e saída de dados, manipulação de strings, números inteiros e de ponto flutuante, e outros tipos de dados básicos do Python.
+*   **Modularização de Código:** Ilustração da organização de funções em módulos separados, como exemplificado pela interação entre `main.py` (interface de usuário) e `calcArea.py` (lógica de cálculo).
+*   **Tratamento de Exceções Básico:** Aplicação de blocos `try-except` para gerenciar e responder a entradas de usuário inválidas, aumentando a robustez dos programas.
 
 ## 🛠️ Tecnologias
 
@@ -99,33 +98,32 @@ A estrutura de diretórios do projeto é organizada da seguinte forma:
 ```
 .
 ├── code-atividades/
-│   ├── 041.py
+│   ├── 041.py                   # Exemplo de exercício de lógica de programação
 │   ├── __pycache__/             # Diretório gerado pelo Python para arquivos compilados (.pyc)
 │   ├── calcArea.py              # Módulo com funções para cálculo de áreas geométricas
 │   ├── ex001.py                 # Exemplo de exercício de lógica de programação
 │   ├── ...                      # Outros arquivos de exercícios (ex002.py a ex048.py, ex20.py a ex46.py)
-│   ├── main.py                  # Ponto de entrada para o exemplo de cálculo de áreas
-│   └── ...
+│   └── main.py                  # Ponto de entrada para o exemplo de cálculo de áreas com menu interativo
 └── README.md                    # Este arquivo de documentação
 ```
 
-*   `code-atividades/`: Contém todos os scripts Python que implementam os exercícios e exemplos práticos de lógica de programação.
-*   `code-atividades/calcArea.py`: Define funções reutilizáveis para calcular a área de diferentes figuras geométricas.
-*   `code-atividades/main.py`: Um script interativo que utiliza as funções de `calcArea.py` para demonstrar o cálculo de áreas através de um menu.
+*   `code-atividades/`: Contém todos os scripts Python que implementam os exercícios e exemplos práticos de lógica de programação. Cada arquivo `exXXX.py` representa um problema distinto.
+*   `calcArea.py`: Um módulo dedicado que encapsula funções para o cálculo de áreas de diferentes figuras geométricas, promovendo a reutilização de código.
+*   `main.py`: O script principal que demonstra a integração com `calcArea.py`, oferecendo um menu interativo e exemplificando o tratamento de entradas do usuário.
 
 ## 🤝 Contribuição
 
-Contribuições são bem-vindas! Se você deseja aprimorar este repositório, adicionar novos exercícios ou corrigir algo, siga os passos abaixo:
+Contribuições são bem-vindas! Se você tiver sugestões de melhoria, novos exercícios ou correções, sinta-se à vontade para abrir uma *issue* ou enviar um *pull request*.
 
-1.  Faça um fork do projeto.
-2.  Crie uma nova branch (`git checkout -b feature/sua-feature`).
-3.  Faça suas alterações e commit-as (`git commit -m 'Adiciona nova feature'`).
-4.  Envie para a branch original (`git push origin feature/sua-feature`).
-5.  Abra um Pull Request detalhando suas modificações.
+Para contribuir:
+1.  Faça um *fork* do repositório.
+2.  Crie uma nova *branch* (`git checkout -b feature/sua-feature`).
+3.  Faça suas alterações e *commit* (`git commit -m 'feat: Adiciona nova funcionalidade'`).
+4.  Envie suas alterações para o *fork* (`git push origin feature/sua-feature`).
+5.  Abra um *pull request* detalhando suas mudanças.
 
 ## 📜 Licença
 
-Este projeto está licenciado sob a Licença MIT. Consulte o arquivo `LICENSE` (se presente) ou a descrição da licença para mais detalhes.
+Este projeto está licenciado sob a Licença MIT. Consulte o arquivo `LICENSE` (se disponível) para mais detalhes.
 
-```
 Vamos codar o futuro! 🚀
